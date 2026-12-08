@@ -35,8 +35,8 @@ I design and build systems on .NET, and I teach. I write about software architec
 
 | | | | |
 | --- | ---: | --- | ---: |
-| Public repositories | **27** | Commits | **21,717** |
-| Stars received | **3,397** | Pull requests | **55** |
+| Public repositories | **27** | Commits | **21,721** |
+| Stars received | **3,398** | Pull requests | **55** |
 | Followers | **2,072** | Code reviews | **28** |
 | Years on GitHub | **13** | Issues opened | **402** |
 
