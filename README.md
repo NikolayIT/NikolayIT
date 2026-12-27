@@ -35,9 +35,9 @@ I design and build systems on .NET, and I teach. I write about software architec
 
 | | | | |
 | --- | ---: | --- | ---: |
-| Public repositories | **27** | Commits | **23,466** |
+| Public repositories | **27** | Commits | **23,474** |
 | Stars received | **3,402** | Pull requests | **55** |
-| Followers | **2,070** | Code reviews | **28** |
+| Followers | **2,071** | Code reviews | **28** |
 | Years on GitHub | **14** | Issues opened | **402** |
 
 ## Languages
@@ -46,4 +46,4 @@ I design and build systems on .NET, and I teach. I write about software architec
 ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%EF%B8%B117.6%25)
 
 
-<sub>Statistics refresh automatically every 12 hours (last update 2026-12-26).</sub>
+<sub>Statistics refresh automatically every 12 hours (last update 2026-12-27).</sub>
